@@ -1,18 +1,17 @@
-# data — never commit
-data/raw/
-data/processed/
+# Nothing in data/ is committed except its README
+data/*
+!data/README.md
+
+# Belt and braces
 *.h5ad
 *.loom
 *.h5
 *.mtx
-!data/README.md
 
-# notebooks
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
 
-# environment / os
 .DS_Store
 .env
 .venv/
